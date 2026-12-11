@@ -13,7 +13,7 @@ from linebot.v3.messaging import (
 from linebot.v3.webhooks import MessageEvent, TextMessageContent
 
 # 模型名稱：用 test.py 成功跑過的那個
-MODEL = "gemini-4-hydrogen"
+MODEL = "gemini-3.5-flash-lite"
 app = Flask(__name__)
 client = genai.Client(
     api_key=os.environ["GEMINI_API_KEY"],
